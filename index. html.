@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Site</title>
+  <style>
+    :root { --fg:#111; --bg:#fff; --accent:#06c; --muted:#666; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg:#eee; --bg:#111; --accent:#6cf; --muted:#999; }
+    }
+    body {
+      margin: 0 auto; max-width: 42rem; padding: 2rem 1rem;
+      font: 16px/1.6 system-ui, -apple-system, sans-serif;
+      color: var(--fg); background: var(--bg);
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 .5rem; }
+    footer { margin-top: 4rem; color: var(--muted); font-size: .875rem; }
+  </style>
+</head>
+<body>
+  <h1>Title goes here</h1>
+  <p>Replace this with one sentence about what this site is.</p>
+
+  <h2>About</h2>
+  <p>Second block of real text.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:you@example.com">you@example.com</a></p>
+
+  <footer><p>&copy; 2026</p></footer>
+</body>
+</html>
